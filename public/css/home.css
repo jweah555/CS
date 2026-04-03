@@ -1,0 +1,327 @@
+.photo {
+    
+    width: 99vw;
+    height: 50vh;
+    object-fit: cover;
+    object-position: center;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.view {
+    margin-top: 2rem;
+    text-align: center;
+    margin-bottom: 1rem;
+
+           font-family: "Roboto Flex", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+
+ 
+}
+    
+.input-group {
+    width: 55%;
+}
+
+.collection-input {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.all-cards {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    row-gap: 2rem;
+
+}
+
+.bottom-cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+.collection-input{
+    display: flex;
+    justify-content: center;
+}
+
+.cart-main {
+    display: flex;
+    
+    justify-content: center;
+    justify-items: center;
+    width: 65%;
+    justify-items: center;
+    margin: auto;
+    gap: 2rem;
+}
+
+.cart-items {
+    display: flex;
+    justify-content: center;
+    
+}
+
+.cart-final-info {
+
+}   
+
+.products {
+    display: flex;
+    
+}
+
+.products:hover {
+    
+}
+
+.products2 {
+    display: flex;
+    flex-direction: column;
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;
+    border-radius: 8px;
+    padding: 1rem;
+    width: 100%;
+}
+
+
+.product-image {
+    width: 25%;
+    border-radius: 8px;
+}
+
+.left-products1 {
+    margin-right: 1rem;
+}
+
+.left-product {
+    display: flex;
+    gap: 1.5rem;
+    flex: 0 0 auto;
+    border-width: 2px;
+    border-style: solid;
+    padding: 1rem;
+    border-radius: 15px;
+    width:100%;
+    margin-bottom: 1rem;
+    
+}
+
+.right-product {
+
+    display: flex;
+    flex: 0 0 auto;
+    flex-direction: column;
+     border-width: 2px;
+    border-style: solid;
+    padding: 1rem;
+    border-radius: 15px;
+    gap: .5rem;
+    width: 35%;
+   
+}
+
+
+
+
+.price-games {
+    display: flex;
+    flex-direction: column;
+    font: 1.2rem;
+}
+
+.checkout-btn {
+    
+}
+
+.right-product button {
+    background-color: black;
+    border-radius: 15px;
+    height: 2.4rem;
+    color: white;
+    width: 9rem;
+
+}
+
+.right-product button:hover {
+    background-color: #F5C857;
+    color: black;
+}
+
+
+.product-info-left {
+    display: flex;
+    flex-direction: column;      
+}
+
+.right-product-post {
+     display: flex;
+    flex: 0 0 auto;
+    flex-direction: column;
+     border-width: 2px;
+    border-style: solid;
+    padding: 1rem;
+    border-radius: 15px;
+    gap: .5rem;
+    width: 100%;
+    background-color: blue;
+}
+
+
+
+.svg-img {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.span-price {
+    font-size: 1.1rem;
+    font-weight: 600;
+   
+}
+
+.quant {
+    margin-left: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.trash {
+    margin-left: auto;
+}
+
+.number-input {
+    border-radius: 10px;
+    width: 5rem;
+}
+
+.in-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* Inventory style */
+.inventory-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    
+}
+
+
+
+.inventory-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    margin-top: 2rem;
+    width: 90%;
+    gap: 3rem;
+}
+
+.in-input {
+ width: 40rem;
+ border-radius: 15px;
+ border-width: .5px;
+
+}
+
+.in-card {
+    width: 100%;
+    padding: .5rem;
+    padding-bottom: 1rem;
+    border-radius: 25px;
+    background-color: white;
+  
+}
+
+.top-card img{
+    border-radius: 20px;
+    margin-bottom: .5rem;
+}
+
+
+.in-bottom-card {
+    padding-left: .5rem;
+    padding-right: .5rem;
+   
+}
+
+
+.card-minidata {
+    display: flex;
+    justify-content: space-between;
+   
+   
+}
+
+.card-minidata span {
+   background-color: #FF5555;
+   padding-top: .5rem;
+   border-radius: 15px;
+   padding-right: 1.2rem;
+   padding-left: .5rem;
+   color: white;
+   
+}
+
+.card-minidata svg {
+    width: 1.5rem;
+}
+
+.card-minidata button{
+    background-color: #0BA6DF;
+    width: 5.2rem;
+    color: white;
+    border-radius: 15px;
+    height: 2.3rem;
+   
+}
+
+
+.card-minidata button:hover {
+    background-color: #FFD93D;
+    color: black;
+}
+
+
+.manage-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+}
+
+
+.manage-form {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+  
+}
+
+.delete-form {
+    width: 15rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
